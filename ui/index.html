@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>TG Drive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading" class="center">Connecting to Telegram…</div>
+
+<div id="login" class="center" hidden>
+  <form id="loginForm" class="card">
+    <h1>TG Drive</h1>
+    <p class="muted">Your files, stored in your own Telegram account.</p>
+    <div data-step="login">
+      <label>API ID <input id="apiId" inputmode="numeric" autocomplete="off"></label>
+      <label>API hash <input id="apiHash" type="password" autocomplete="off"></label>
+      <label>Phone number <input id="phone" placeholder="+91 98765 43210" autocomplete="off"></label>
+      <p class="muted small">Get the API ID and hash at my.telegram.org → API development tools.</p>
+    </div>
+    <div data-step="code" hidden><label>Login code <input id="code" inputmode="numeric" autocomplete="off"></label><p id="codeHint" class="muted small"></p></div>
+    <div data-step="password" hidden><label>Two-step verification password <input id="pw" type="password"></label></div>
+    <p id="loginError" class="error"></p>
+    <div class="row"><button type="button" id="back" hidden>Start over</button><button class="primary" id="next">Send code</button></div>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <nav id="crumbs"></nav>
+    <div class="row">
+      <button id="newFolder">New folder</button>
+      <button id="upload" class="primary">Upload files</button>
+      <button id="refresh">Refresh</button>
+      <button id="logout">Log out</button>
+    </div>
+  </header>
+  <main id="main">
+    <p id="status" class="muted"></p>
+    <table>
+      <thead><tr><th>Name</th><th class="size">Size</th><th class="date">Added</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <section id="transfers" hidden>
+    <div class="row between"><strong>Transfers</strong><button id="clear">Clear finished</button></div>
+    <ul id="transferList"></ul>
+  </section>
+</div>
+
+<dialog id="modal">
+  <form method="dialog">
+    <p id="modalText"></p>
+    <input id="modalInput" autocomplete="off">
+    <div class="row end"><button value="cancel">Cancel</button><button value="ok" id="modalOk" class="primary">OK</button></div>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

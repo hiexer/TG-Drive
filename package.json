@@ -1,0 +1,52 @@
+{
+  "name": "tg-drive",
+  "version": "1.0.0",
+  "description": "Cloud storage on top of your Telegram account",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "dist": "electron-builder --win --linux --x64 --publish never"
+  },
+  "keywords": [],
+  "author": "TG Drive",
+  "license": "MIT",
+  "dependencies": {
+    "telegram": "^2.26.22"
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  },
+  "productName": "TG Drive",
+  "build": {
+    "appId": "app.tgdrive.desktop",
+    "productName": "TG Drive",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "ui/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "signExecutable": false
+    },
+    "portable": {
+      "artifactName": "TG-Drive-Portable.exe"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Utility"
+    },
+    "appImage": {
+      "artifactName": "TG-Drive.AppImage"
+    },
+    "npmRebuild": false,
+    "publish": null
+  }
+}
