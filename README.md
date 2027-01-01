@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/github/v/release/hiexer/TG-Drive?include_prereleases" alt="Release">
   <img src="https://img.shields.io/github/downloads/hiexer/TG-Drive/total" alt="Downloads">
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge" alt="License: MIT">
+    <img src="https://img.shields.io/badge/License-MIT-brightgreen" alt="License: MIT">
   </a>
 </p>
 
