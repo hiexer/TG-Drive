@@ -75,12 +75,6 @@ The Windows portable build does not need Wine. An installer (`--win nsis`) does.
 | `build/icon.png` | App icon used by the build |
 | `package.json`, `package-lock.json` | Dependencies and build settings |
 
-## What to commit
-Commit everything in the table above, plus `README.md` and `.gitignore`.
-
-Do **not** commit `node_modules/` or `dist/` (both are regenerated), or any saved login. `.gitignore` already excludes them.
-Publish the built `.exe` and `.AppImage` as release downloads (for example GitHub Releases), not in the repository.
-
 ## How data is stored
 - There is no database. Each file's caption records its name, size and part number.
 - A folder channel's description records its parent folder.
