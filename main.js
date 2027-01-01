@@ -151,9 +151,16 @@ handle('download', async (folder, id, name) => {
 });
 handle('cancel', (id) => transfers.get(id)?.abort());
 
+handle('window', (action) => {
+  if (action === 'minimize') win.minimize();
+  else if (action === 'maximize') win.isMaximized() ? win.unmaximize() : win.maximize();
+  else if (action === 'close') win.close();
+});
+
 function createWindow() {
   win = new BrowserWindow({
-    width: 1000, height: 700, minWidth: 640, minHeight: 440, title: 'TG Drive', autoHideMenuBar: true,
+    width: 1000, height: 700, minWidth: 640, minHeight: 440, title: 'TG Drive', autoHideMenuBar: true, frame: false,
+    icon: path.join(__dirname, 'ui', 'icon.png'),
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: true, spellcheck: false },
   });
   win.removeMenu();

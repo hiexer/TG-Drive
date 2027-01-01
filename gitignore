@@ -1,9 +1,0 @@
-node_modules/
-dist/
-*.zip
-*.log
-
-# never commit a saved login
-session.bin
-folders.json
-.env

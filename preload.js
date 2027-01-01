@@ -7,7 +7,7 @@ const call = (channel) => async (...args) => {
   return r.value;
 };
 const api = Object.fromEntries(['resume', 'sendCode', 'signIn', 'password', 'logout', 'list', 'createFolder',
-  'renameFolder', 'deleteFolder', 'renameFile', 'deleteFile', 'pickAndUpload', 'download', 'cancel'].map((c) => [c, call(c)]));
+  'renameFolder', 'deleteFolder', 'renameFile', 'deleteFile', 'pickAndUpload', 'download', 'cancel', 'window'].map((c) => [c, call(c)]));
 api.uploadDropped = (folder, files) => call('upload')(folder, [...files].map((f) => webUtils.getPathForFile(f)).filter(Boolean));
 api.onTransfer = (cb) => ipcRenderer.on('transfer', (_e, t) => cb(t));
 contextBridge.exposeInMainWorld('drive', api);
