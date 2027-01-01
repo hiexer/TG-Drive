@@ -13,12 +13,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hiexer/TG-Drive/releases/latest/download/TG-Drive-Portable.exe">
-    <img src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge" alt="Download for Windows">
-  </a>
-  <a href="https://github.com/hiexer/TG-Drive/releases/latest/download/TG-Drive.AppImage">
-    <img src="https://img.shields.io/badge/Download-Linux-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux">
-  </a>
+  <a href="https://github.com/hiexer/TG-Drive/releases/latest/download/TG-Drive-Portable.exe" target="_blank"><img alt="undefined" src="https://badgen.net/badge/Download/Windows/?color=blue&icon=windows&label"></a>
+  <a href="https://github.com/hiexer/TG-Drive/releases/latest/download/TG-Drive.AppImage" target="_blank"><img alt="undefined" src="https://badgen.net/badge/Download/Linux?color=orange&icon=linux&label"></a>
 </p>
 A desktop cloud-storage app that keeps your files in your own Telegram account. Runs on Windows and Linux.
 
