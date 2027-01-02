@@ -164,7 +164,7 @@ window.addEventListener('dragover', (e) => { e.preventDefault(); e.dataTransfer.
 window.addEventListener('dragleave', () => { if (depth && --depth === 0) dropping(false); });
 window.addEventListener('drop', (e) => {
   e.preventDefault(); dropping(false);
-  if (accepts(e) && e.dataTransfer.files.length) drive.uploadDropped(folder, e.dataTransfer.files).catch((err) => ($('status').textContent = err.message));
+  if (accepts(e) && e.dataTransfer.files.length) drive.uploadDropped(folder, [...e.dataTransfer.files]) .catch((err) => ($('status').textContent = err.message)); // a FileList cannot cross into preload, so pass an array
 });
 
 const items = new Map();
