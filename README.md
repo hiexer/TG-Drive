@@ -90,6 +90,6 @@ The Windows portable build does not need Wine. An installer (`--win nsis`) does.
 - The login session is saved on your computer, encrypted when the OS keychain allows. Log out on shared machines.
 - Tested against a simulated Telegram, not a live account. The Windows build has not been run on Windows.
 
-##License
+## License
 
 MIT
